@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Kanishk's AI Assistant",
+  "version": "1.0.6",
+  "description": "Voice-powered assistant for tab management, search, and workspaces.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "tabGroups",
+    "activeTab"
+  ],
+  "background": {
+    "service_worker": "scripts/background.js"
+  },
+  "action": {
+    "default_title": "Kanishk's AI Assistant",
+    "default_popup": "popup.html"
+  },
+  
+  "commands": {
+    "toggle-assistant": {
+      "description": "Open Kanishk's AI Assistant",
+      "suggested_key": {
+        "default": "Ctrl+Shift+K",
+        "mac": "Command+Shift+K"
+      }
+    }
+  }
+}

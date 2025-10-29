@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Kanishk's AI Assistant</title>
+	<link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+	<div class="container">
+		<header class="header">
+			<h1>Kanishk's AI Assistant</h1>
+			<p class="status" id="status">Ready</p>
+		</header>
+
+		<section class="controls">
+			<div class="grid">
+				<button id="btnPrioritize">Prioritize Tabs</button>
+				<button id="btnCloseDuplicates">Close Duplicates</button>
+				<button id="btnGroupSimilar">Group Similar</button>
+				<button id="btnSort">Sort A→Z</button>
+			</div>
+			<div class="search">
+				<input id="searchInput" type="text" placeholder="Search the web...">
+				<button id="btnSearch">Search</button>
+			</div>
+		</section>
+
+		<section class="workspaces">
+			<h2>Workspaces</h2>
+			<div class="workspace-actions">
+				<input id="workspaceName" type="text" placeholder="Workspace name">
+				<button id="btnSaveWorkspace">Save</button>
+				<button id="btnOpenWorkspace">Open</button>
+				<button id="btnDeleteWorkspace">Delete</button>
+			</div>
+			<select id="workspaceList"></select>
+		</section>
+
+	</div>
+
+	<script src="scripts/popup.js"></script>
+</body>
+</html>
